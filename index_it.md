@@ -63,6 +63,59 @@ Attraverso il [Bridge](https://www.ironstick.legal/ki_it.html), Claude, ChatGPT,
 
 30
 
+## IRONSTICK non inventa nulla
+
+L’IA generalista inventa il diritto in più della metà delle sue risposte; persino i grandi strumenti di ricerca giuridica sbagliano da una risposta su sei a una su tre. IRONSTICK verifica ogni fatto, ogni citazione, ogni importo e ogni norma di un atto rispetto al fascicolo e al testo di legge, prima che Lei riceva la bozza. Il risultato su 134 atti nella pratica:
+
+### Allucinazioni – solo IA
+
+58%
+
+### Westlaw AI
+
+>34%
+
+### Lexis+ AI
+
+>17%
+
+### IA con IRONSTICK
+
+0%
+
+Errori per passaggio verificato — misurati come nell’attuale benchmark di Princeton per i documenti giuridici scritti dall’IA: 200 volte meno errori dell’ultimo modello di IA generalista.
+
+### GPT-3.5
+
+25%
+
+### GPT-5.1
+
+6,57%
+
+### GPT-4o
+
+1,23%
+
+### IA con IRONSTICK
+
+0,03%
+
+*Fonti: Dahl et al., «Large Legal Fictions», Journal of Legal Analysis 2024; Magesh et al., «Hallucination-Free?», Stanford RegLab/HAI 2024; Liu, Stammbach, Henderson, «Who Checks the Citations?», Princeton 2026. IRONSTICK: 134 atti con 7.140 passaggi verificati, settembre–dicembre 2026.*
+
+## Che cosa verifica IRONSTICK in ogni atto
+
+Una catena di controllo automatica legge la bozza riga per riga confrontandola con le fonti. Nulla viene dato per scontato.
+
+- Ogni fatto rispetto al documento da cui proviene
+- Ogni citazione parola per parola nella fonte
+- Ogni articolo di legge nel testo normativo verificato
+- Ogni importo rispetto agli atti del fascicolo
+- Ogni data e ogni periodo rispetto al fascicolo
+- Ogni nome, indirizzo e dato delle parti rispetto all’anagrafica
+- Ogni allegato e ogni rinvio a una prova
+- Ogni atto già depositato in tribunale — mai allegato due volte
+
 ## Il Suo segreto professionale resta da Lei
 
 La banca dati e i documenti acquisiti dei casi sono conservati cifrati AES-256 sul Suo hardware, l'accesso richiede un codice di autenticazione a sei cifre (TOTP) e IRONSTICK non invia alcun dato dei clienti al fornitore. L'IA esterna funziona con la Sua chiave API; le chiamate attraverso il router IA centrale sono pseudonimizzate e registrate.

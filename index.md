@@ -63,6 +63,59 @@ Through the [Bridge](https://www.ironstick.legal/ki.html), Claude, ChatGPT, Qwen
 
 30
 
+## IRONSTICK doesn’t make things up
+
+General AI invents law in more than half of its answers; even the major legal research tools get it wrong in one answer in six to one in three. IRONSTICK checks every fact, every quotation, every amount and every norm of a pleading against the case file and the statute text before you receive the draft. The result from 134 pleadings in practice:
+
+### Hallucinations – AI alone
+
+58%
+
+### Westlaw AI
+
+>34%
+
+### Lexis+ AI
+
+>17%
+
+### AI with IRONSTICK
+
+0%
+
+Errors per checked passage — measured as in the current Princeton benchmark for AI-written legal documents: 200 times fewer errors than the latest general AI model.
+
+### GPT-3.5
+
+25%
+
+### GPT-5.1
+
+6.57%
+
+### GPT-4o
+
+1.23%
+
+### AI with IRONSTICK
+
+0.03%
+
+*Sources: Dahl et al., “Large Legal Fictions”, Journal of Legal Analysis 2024; Magesh et al., “Hallucination-Free?”, Stanford RegLab/HAI 2024; Liu, Stammbach, Henderson, “Who Checks the Citations?”, Princeton 2026. IRONSTICK: 134 pleadings with 7,140 checked passages, September–December 2026.*
+
+## What IRONSTICK checks in every pleading
+
+An automatic review chain reads the draft line by line against the sources. Nothing is taken on trust.
+
+- Every fact against the document it comes from
+- Every quotation word for word in the source
+- Every article of law in the verified statute text
+- Every amount against the case records
+- Every date and time span against the file
+- Every name, address and party detail against the records
+- Every annex and every reference to evidence
+- Every filing already at court — never annexed twice
+
 ## Your professional secrecy stays with you
 
 The database and the captured case documents are stored AES-256-encrypted on your own hardware, access requires a six-digit authenticator code (TOTP), and IRONSTICK sends no client data to the vendor. External AI runs with your own API key; calls through the central AI router are pseudonymised and logged.

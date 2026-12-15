@@ -63,6 +63,59 @@ A través del [Bridge](https://www.ironstick.legal/ki_es.html), Claude, ChatGPT,
 
 30
 
+## IRONSTICK no se inventa nada
+
+La IA generalista inventa derecho en más de la mitad de sus respuestas; incluso las grandes herramientas de investigación jurídica fallan en una de cada seis a una de cada tres respuestas. IRONSTICK comprueba cada hecho, cada cita, cada importe y cada norma de un escrito frente al expediente y al texto legal antes de que usted reciba el borrador. El resultado de 134 escritos en la práctica:
+
+### Alucinaciones – solo IA
+
+58 %
+
+### Westlaw AI
+
+>34 %
+
+### Lexis+ AI
+
+>17 %
+
+### IA con IRONSTICK
+
+0 %
+
+Errores por pasaje comprobado — medidos como en el actual benchmark de Princeton para documentos jurídicos redactados por IA: 200 veces menos errores que el último modelo de IA generalista.
+
+### GPT-3.5
+
+25 %
+
+### GPT-5.1
+
+6,57 %
+
+### GPT-4o
+
+1,23 %
+
+### IA con IRONSTICK
+
+0,03 %
+
+*Fuentes: Dahl et al., «Large Legal Fictions», Journal of Legal Analysis 2024; Magesh et al., «Hallucination-Free?», Stanford RegLab/HAI 2024; Liu, Stammbach, Henderson, «Who Checks the Citations?», Princeton 2026. IRONSTICK: 134 escritos con 7140 pasajes comprobados, septiembre–diciembre de 2026.*
+
+## Qué comprueba IRONSTICK en cada escrito
+
+Una cadena de revisión automática lee el borrador línea por línea frente a las fuentes. Nada se da por bueno sin comprobarlo.
+
+- Cada hecho frente al documento del que procede
+- Cada cita palabra por palabra en la fuente
+- Cada artículo de ley en el texto legal verificado
+- Cada importe frente a los autos
+- Cada fecha y cada plazo frente al expediente
+- Cada nombre, dirección y dato de las partes frente a los registros
+- Cada anexo y cada referencia a una prueba
+- Cada escrito que ya obra en el tribunal — nunca se anexa dos veces
+
 ## Su secreto profesional queda con usted
 
 La base de datos y los documentos de expediente registrados se almacenan cifrados con AES-256 en su propio hardware, el acceso exige un código de autenticación de seis dígitos (TOTP) e IRONSTICK no envía datos de clientes al proveedor. La IA externa funciona con su propia clave de API; las llamadas a través del enrutador central de IA se seudonimizan y se registran.

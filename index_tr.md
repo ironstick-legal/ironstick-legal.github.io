@@ -63,6 +63,59 @@ Sonuç, sizin kontrol edip son halini verdiğiniz ve imzaladığınız, sunulmay
 
 30
 
+## IRONSTICK hiçbir şey uydurmaz
+
+Genel amaçlı yapay zekâ, yanıtlarının yarısından fazlasında hukuk uyduruyor; büyük hukuki araştırma araçları bile her altı yanıttan biri ile her üç yanıttan biri arasında yanılıyor. IRONSTICK, taslak size ulaşmadan önce bir dilekçedeki her olguyu, her alıntıyı, her tutarı ve her normu dosyaya ve kanun metnine karşı kontrol eder. Uygulamadaki 134 dilekçenin sonucu:
+
+### Halüsinasyon – yalnızca yapay zekâ
+
+%58
+
+### Westlaw AI
+
+>%34
+
+### Lexis+ AI
+
+>%17
+
+### IRONSTICK ile yapay zekâ
+
+%0
+
+Kontrol edilen pasaj başına hata — Princeton’ın yapay zekâ tarafından yazılan hukuki belgeler için güncel kıyaslamasındaki gibi ölçüldü: en yeni genel amaçlı yapay zekâ modelinden 200 kat daha az hata.
+
+### GPT-3.5
+
+%25
+
+### GPT-5.1
+
+%6,57
+
+### GPT-4o
+
+%1,23
+
+### IRONSTICK ile yapay zekâ
+
+%0,03
+
+*Kaynaklar: Dahl et al., “Large Legal Fictions”, Journal of Legal Analysis 2024; Magesh et al., “Hallucination-Free?”, Stanford RegLab/HAI 2024; Liu, Stammbach, Henderson, “Who Checks the Citations?”, Princeton 2026. IRONSTICK: 7.140 kontrol edilmiş pasaja sahip 134 dilekçe, Eylül–Aralık 2026.*
+
+## IRONSTICK her dilekçede neyi kontrol eder
+
+Otomatik bir kontrol zinciri taslağı satır satır kaynaklarla karşılaştırarak okur. Hiçbir şey körü körüne kabul edilmez.
+
+- Her olgu, geldiği belgeye karşı
+- Her alıntı, kaynakta kelimesi kelimesine
+- Her kanun maddesi, doğrulanmış kanun metninde
+- Her tutar, dosya kayıtlarına karşı
+- Her tarih ve her süre, dosyaya karşı
+- Her ad, adres ve taraf bilgisi, kayıtlara karşı
+- Her ek ve her delil atfı
+- Mahkemede zaten bulunan her evrak — asla iki kez eklenmez
+
 ## Meslek sırrınız sizde kalır
 
 Veritabanı ve kaydedilen dava belgeleri AES-256 ile şifrelenmiş olarak kendi donanımınızda bulunur; erişim altı haneli bir doğrulayıcı kodu (TOTP) gerektirir ve IRONSTICK, sağlayıcıya hiçbir müvekkil verisi göndermez. Harici yapay zekâ kendi API anahtarınızla çalışır; merkezi yapay zekâ yönlendiricisi üzerinden yapılan çağrılar takma adlandırılır ve kayıt altına alınır.

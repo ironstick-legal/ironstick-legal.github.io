@@ -63,6 +63,59 @@ Via de [Bridge](https://www.ironstick.legal/ki_nl.html) werken Claude, ChatGPT, 
 
 30
 
+## IRONSTICK verzint niets
+
+Algemene AI verzint recht in meer dan de helft van haar antwoorden; zelfs de grote juridische onderzoekstools zitten in één op de zes tot één op de drie antwoorden fout. IRONSTICK controleert elk feit, elk citaat, elk bedrag en elke norm van een processtuk tegen het dossier en de wettekst, voordat u het concept ontvangt. Het resultaat uit 134 processtukken in de praktijk:
+
+### Hallucinaties – alleen AI
+
+58%
+
+### Westlaw AI
+
+>34%
+
+### Lexis+ AI
+
+>17%
+
+### AI met IRONSTICK
+
+0%
+
+Fouten per gecontroleerde passage — gemeten zoals in de actuele Princeton-benchmark voor door AI geschreven juridische documenten: 200 keer minder fouten dan het nieuwste algemene AI-model.
+
+### GPT-3.5
+
+25%
+
+### GPT-5.1
+
+6,57%
+
+### GPT-4o
+
+1,23%
+
+### AI met IRONSTICK
+
+0,03%
+
+*Bronnen: Dahl et al., ‘Large Legal Fictions’, Journal of Legal Analysis 2024; Magesh et al., ‘Hallucination-Free?’, Stanford RegLab/HAI 2024; Liu, Stammbach, Henderson, ‘Who Checks the Citations?’, Princeton 2026. IRONSTICK: 134 processtukken met 7.140 gecontroleerde passages, september–december 2026.*
+
+## Wat IRONSTICK in elk processtuk controleert
+
+Een automatische controleketen leest het concept regel voor regel tegen de bronnen. Niets wordt op goed vertrouwen aangenomen.
+
+- Elk feit tegen het document waaruit het komt
+- Elk citaat woord voor woord in de bron
+- Elk wetsartikel in de geverifieerde wettekst
+- Elk bedrag tegen de dossierstukken
+- Elke datum en elke termijn tegen het dossier
+- Elke naam, elk adres en elk partijgegeven tegen de registratie
+- Elke bijlage en elke verwijzing naar bewijs
+- Elk stuk dat al bij de rechtbank ligt — nooit twee keer bijgevoegd
+
 ## Uw beroepsgeheim blijft bij u
 
 De database en de vastgelegde zaakdocumenten staan met AES-256 versleuteld op uw eigen hardware, voor toegang is een zescijferige authenticatorcode (TOTP) vereist, en IRONSTICK stuurt geen cliëntgegevens naar de leverancier. Externe AI werkt met uw eigen API-sleutel; aanroepen via de centrale AI-router worden gepseudonimiseerd en gelogd.

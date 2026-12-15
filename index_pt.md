@@ -63,6 +63,59 @@ Através da [Bridge](https://www.ironstick.legal/ki_pt.html), Claude, ChatGPT, Q
 
 30
 
+## O IRONSTICK não inventa nada
+
+A IA generalista inventa direito em mais de metade das suas respostas; mesmo as grandes ferramentas de pesquisa jurídica erram numa em cada seis a uma em cada três respostas. O IRONSTICK verifica cada facto, cada citação, cada montante e cada norma de uma peça processual face ao processo e ao texto legal, antes de receber o rascunho. O resultado de 134 peças processuais na prática:
+
+### Alucinações – só IA
+
+58%
+
+### Westlaw AI
+
+>34%
+
+### Lexis+ AI
+
+>17%
+
+### IA com IRONSTICK
+
+0%
+
+Erros por passagem verificada — medidos como no atual benchmark de Princeton para documentos jurídicos escritos por IA: 200 vezes menos erros do que o mais recente modelo de IA generalista.
+
+### GPT-3.5
+
+25%
+
+### GPT-5.1
+
+6,57%
+
+### GPT-4o
+
+1,23%
+
+### IA com IRONSTICK
+
+0,03%
+
+*Fontes: Dahl et al., «Large Legal Fictions», Journal of Legal Analysis 2024; Magesh et al., «Hallucination-Free?», Stanford RegLab/HAI 2024; Liu, Stammbach, Henderson, «Who Checks the Citations?», Princeton 2026. IRONSTICK: 134 peças processuais com 7140 passagens verificadas, setembro–dezembro de 2026.*
+
+## O que o IRONSTICK verifica em cada peça processual
+
+Uma cadeia de verificação automática lê o rascunho linha a linha face às fontes. Nada é aceite sem verificação.
+
+- Cada facto face ao documento de onde provém
+- Cada citação palavra a palavra na fonte
+- Cada artigo de lei no texto legal verificado
+- Cada montante face aos autos
+- Cada data e cada prazo face ao processo
+- Cada nome, morada e dado das partes face aos registos
+- Cada anexo e cada remissão para prova
+- Cada peça que já consta do tribunal — nunca anexada duas vezes
+
 ## O seu sigilo profissional fica consigo
 
 A base de dados e os documentos dos processos registados ficam cifrados com AES-256 no seu próprio hardware, o acesso exige um código de autenticação de seis dígitos (TOTP), e o IRONSTICK não envia dados de clientes ao fornecedor. A IA externa funciona com a sua própria chave de API; as chamadas através do router central de IA são pseudonimizadas e registadas.

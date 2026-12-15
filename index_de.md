@@ -63,6 +63,59 @@ Das Ergebnis ist eine einreichungsfähige Vorlage, die Sie prüfen, finalisieren
 
 30
 
+## IRONSTICK erfindet nichts
+
+Allgemeine KI erfindet Recht in mehr als der Hälfte ihrer Antworten, selbst die großen juristischen Recherche-Tools liegen in jeder sechsten bis jeder dritten Antwort daneben. IRONSTICK prüft jede Tatsache, jedes Zitat, jeden Betrag und jede Norm eines Schriftsatzes gegen die Akte und den Gesetzestext, bevor Sie den Entwurf erhalten. Das Ergebnis aus 134 Schriftsätzen der Praxis:
+
+### Halluzinationen – KI allein
+
+58 %
+
+### Westlaw AI
+
+>34 %
+
+### Lexis+ AI
+
+>17 %
+
+### KI mit IRONSTICK
+
+0 %
+
+Fehler je geprüfter Stelle — gemessen wie im aktuellen Princeton-Benchmark für KI-geschriebene juristische Dokumente: 200-mal weniger Fehler als das neueste allgemeine KI-Modell.
+
+### GPT-3.5
+
+25 %
+
+### GPT-5.1
+
+6,57 %
+
+### GPT-4o
+
+1,23 %
+
+### KI mit IRONSTICK
+
+0,03 %
+
+*Quellen: Dahl et al., „Large Legal Fictions“, Journal of Legal Analysis 2024; Magesh et al., „Hallucination-Free?“, Stanford RegLab/HAI 2024; Liu, Stammbach, Henderson, „Who Checks the Citations?“, Princeton 2026. IRONSTICK: 134 Schriftsätze mit 7.140 geprüften Stellen, September–Dezember 2026.*
+
+## Was IRONSTICK in jedem Schriftsatz prüft
+
+Eine automatische Prüfkette liest den Entwurf Zeile für Zeile gegen die Quellen. Nichts wird ungeprüft übernommen.
+
+- Jede Tatsache gegen das Dokument, aus dem sie stammt
+- Jedes Zitat Wort für Wort in der Quelle
+- Jeden Gesetzesartikel im geprüften Gesetzestext
+- Jeden Betrag gegen die Akte
+- Jedes Datum und jeden Zeitraum gegen die Akte
+- Jeden Namen, jede Adresse und jede Parteiangabe gegen die Stammdaten
+- Jede Beilage und jeden Beweisverweis
+- Jede Eingabe, die schon bei Gericht liegt — nie doppelt beigelegt
+
 ## Ihr Berufsgeheimnis bleibt bei Ihnen
 
 Die Datenbank und die erfassten Falldokumente liegen AES-256-verschlüsselt auf Ihrer eigenen Hardware, der Zugriff erfordert einen sechsstelligen Authenticator-Code (TOTP), und IRONSTICK sendet keine Mandantendaten an den Anbieter. Externe KI läuft mit Ihrem eigenen API-Schlüssel; Aufrufe über den zentralen KI-Router werden pseudonymisiert und protokolliert.
