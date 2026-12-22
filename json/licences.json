@@ -1,0 +1,339 @@
+{
+  "format": 1,
+  "updated": "2026-11-28",
+  "languages": [
+    "de"
+  ],
+  "licences": [
+    {
+      "id": "base",
+      "bit": null,
+      "group": "base",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "Grundlizenz"
+      },
+      "description": {
+        "de": "Die komplette Software für Ihre Fallarbeit am Windows-Arbeitsplatz: Mandanten und Fälle verwalten, Personen, Firmen und Institutionen pflegen, Dokumente erfassen, klassifizieren und mit Texterkennung auswerten, eine globale Suche über alle Fälle und Volltexte, Kalender mit Live-Notizblock, fallübergreifendes Tagesprotokoll, Tags, Textverarbeitung für Schriftsätze und Briefe, E-Mail-Monitor mit Fall-Zuordnung, passive Zeiterfassung, Gerichtspost-Import, Gesetzesbibliothek, Datenkonsistenz-Monitor, Mail-Versand, Geheim-Dokumente und Backup. Datenbank und Dokumentenablage liegen verschlüsselt auf Ihrem Rechner."
+      },
+      "benefit": {
+        "de": "Ein Arbeitsplatz für die ganze Fallarbeit: Akten, Dokumente, Fristen, Termine und Korrespondenz an einem Ort, durchsuchbar bis in den letzten Volltext, geschützt durch Verschlüsselung der Datenbank und der Dateien."
+      },
+      "bookable_with": {
+        "de": "Voraussetzung für alle weiteren Lizenzen"
+      }
+    },
+    {
+      "id": "whatsapp_import",
+      "bit": 0,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "WhatsApp-Import"
+      },
+      "description": {
+        "de": "Importiert einen WhatsApp-Chatverlauf (Export als .txt) per Ziehen und Ablegen. IRONSTICK zeigt vorab eine Vorschau mit Statistik und farblich getrennten Sprechern und legt den Chat danach als Beweismittel in der Fallchronik ab, mit vollständigem, durchsuchbarem Text."
+      },
+      "benefit": {
+        "de": "Chats sind oft das wichtigste Beweismittel. Mit dem Import steht der ganze Verlauf sauber geordnet in der Akte, ist über die globale Suche auffindbar und kann wörtlich zitiert werden, ohne Abtippen und ohne Screenshots."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "mp3_transcription",
+      "bit": 1,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "MP3-Transkription"
+      },
+      "description": {
+        "de": "Laden Sie Gesprächsmitschnitte als MP3 hoch, sehen Sie die echte Wellenform und schneiden Sie bildgenau ohne Qualitätsverlust zu. Die automatische Transkription schreibt das Gespräch in der gewählten Sprache mit, in drei Qualitätsstufen; die Spracherkennung läuft auf Ihrem Rechner, die KI ordnet anschließend die Sprecher zu. Dazu kommt die Live-Aufnahme über das Mikrofon mit laufender Transkription. Das Ergebnis korrigieren Sie im Editor und erfassen es direkt im Fall."
+      },
+      "benefit": {
+        "de": "Aus stundenlangen Aufnahmen werden in kurzer Zeit durchsuchbare, zitierfähige Protokolle, die Sie wörtlich zitieren und direkt in der Fallchronik ablegen."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "redaction",
+      "bit": 2,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "PDF-Schwärzung"
+      },
+      "description": {
+        "de": "Findet sensible Daten in PDF-Dokumenten nach Kategorien, die Sie wählen: Mandanten, Namen aus Fällen, Orte, Beträge, Daten, Akten- und Fallnummern, Ausweisnummern, IBAN, E-Mail-Adressen, Telefon- und Vertragsnummern. Die Analyse läuft lokal. Auf Wunsch sucht zusätzlich eine KI mit, die dafür nur den bereits maskierten Text erhält. In der Kontrollansicht sehen Sie jede Seite mit allen Fundstellen und bestimmen selbst, was geschwärzt wird. Die schwarzen Balken werden fest in ein neues PDF eingebrannt."
+      },
+      "benefit": {
+        "de": "Dokumente für Akteneinsicht, Gegenseite oder Veröffentlichung schwärzen Sie in Minuten statt Stunden, ohne Stellen zu übersehen. Die Schwärzung ist eingebrannt: Darunter liegt kein lesbarer Text mehr."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "ai_instruction",
+      "bit": 3,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "AI-Instruktion"
+      },
+      "description": {
+        "de": "Für KI-Modelle, die keinen MCP-Server anbinden können und deshalb keine direkte Verbindung zu IRONSTICK haben. Suchen Sie den Mandanten und klicken Sie auf „AI-Instruktion“: Sie erhalten alle KI-Skills dieses Mandanten mit den Fall- und Arbeitsanweisungen als ZIP-Datei oder als Einzeldateien in Google Drive. Diese laden Sie in die KI Ihrer Wahl hoch."
+      },
+      "benefit": {
+        "de": "Auch eine KI ohne MCP-Anbindung arbeitet auf dem Stand Ihrer Akte: Sie kennt den Mandanten, seine Fälle und Ihre Arbeitsweise."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "file_to_markdown",
+      "bit": 4,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "Datei → Markdown"
+      },
+      "description": {
+        "de": "Wandelt Dateien in sauberen Markdown-Text um: PDF (auch eingescannte Seiten mit Texterkennung), DOCX, ODT, ODS, XLSX, CSV, DIF, RTF, XML, HTML und TXT. Bei PDF-Scans kann eine KI die Texterkennung zusätzlich korrigieren. Das Ergebnis laden Sie direkt herunter."
+      },
+      "benefit": {
+        "de": "Beliebige Dokumente werden in Sekunden zu klarem, durchsuchbarem Text, bereit für die Weiterarbeit in Textverarbeitung, Wiki oder KI."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "pdf_stamping",
+      "bit": 5,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "PDF-Stempeln"
+      },
+      "description": {
+        "de": "Legen Sie ein beliebiges PDF ab und sehen Sie jede Seite als Vorschau. Über jeder Seite wählen Sie per Klick „Originalgetreue Kopie“, „Kopie“ oder „Geheim“: Der Kopie-Vermerk mit Datum, das diagonale „KOPIE“ oder der rote Geheim-Streifen mit „GEHEIM“ erscheinen sofort auf genau dieser Seite. Ein Klick auf die Seite zeigt sie groß. Am Ende exportieren Sie das fertige PDF; unveränderte Seiten bleiben unverändert."
+      },
+      "benefit": {
+        "de": "Kopien für Gericht, Behörde oder Gegenseite kennzeichnen Sie in Sekunden, Seite für Seite und ohne Drucken und Einscannen. Vertrauliche Unterlagen sind auf den ersten Blick als geheim erkennbar."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "pdf_reduction",
+      "bit": 6,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "PDF verkleinern"
+      },
+      "description": {
+        "de": "Ziehen Sie ein oder mehrere PDFs in das Feld: IRONSTICK verkleinert die enthaltenen Bilder auf 75 dpi in Graustufen. Text bleibt Text, Schriften und eine vorhandene Texterkennung bleiben vollständig erhalten, reine Schwarzweiß-Scans bleiben unberührt. Für jede Datei sehen Sie die Größe vorher und nachher und laden das Ergebnis direkt herunter."
+      },
+      "benefit": {
+        "de": "Große Scans passen danach in jede E-Mail und in jedes Upload-Portal von Gericht und Behörde, bleiben durchsuchbar und gut lesbar."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "pdf_badscan",
+      "bit": 7,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "PDF-Badscan"
+      },
+      "description": {
+        "de": "Macht aus einem digitalen PDF einen qualitätsreduzierten Scan wie vom Papier. Ziehen Sie ein oder mehrere PDFs in das Feld: Jede Seite wird zu einem Graustufenbild; Textebene, Kommentare, Formularfelder und Metadaten des Originals entfallen vollständig. Das Ergebnis ist ein PDF der Version 1.1. Mehrstellige Zahlen erhalten ein Staubkorn, der übrige Staub liegt an der Schrift wie bei einem echten Scan. Auf Wunsch kommen echte Scanfehler hinzu: leichte Schräglage, Rauschen, ungleichmäßige Helligkeit und ein Schatten an der Blattkante."
+      },
+      "benefit": {
+        "de": "Ein PDF garantiert ohne versteckte Inhalte: kein kopierbarer Text, keine Kommentare, keine Formulardaten und keine Metadaten des Originals gehen mit hinaus."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "pdf_merge",
+      "bit": 8,
+      "group": "base_module",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "PDF zusammenführen"
+      },
+      "description": {
+        "de": "Ziehen Sie mehrere PDF-Dokumente nacheinander in das Feld: Von jedem erscheint die erste Seite als kleines Bild mit dem Dateinamen. Die Reihenfolge ändern Sie mit der Maus, ein falsch abgelegtes Dokument entfernen Sie mit der Entf-Taste. Ein Klick auf „Generieren“ fügt alle Dokumente zu einem einzigen PDF zusammen. Die Seiten werden unverändert übernommen, mit Textebene und in voller Qualität."
+      },
+      "benefit": {
+        "de": "Beilagen, Belege und Anlagen werden zu einer einzigen Datei, die sich in einem Stück versenden, hochladen oder einreichen lässt."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "bridge_claude",
+      "bit": 50,
+      "group": "bridge",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "Claude Desktop Bridge"
+      },
+      "description": {
+        "de": "Verbindet Claude Desktop direkt mit Ihrem IRONSTICK. Die KI arbeitet mit Ihren echten Falldaten: Sie liest Chroniken, Volltexte und Belege, durchsucht Ihre Akten, prüft Fristen und Termine, zitiert Gesetze aus Ihrer Gesetzesbibliothek und erstellt Schriftsätze, Briefe und E-Mails. Jeder Entwurf durchläuft vor der Auslieferung eine deterministische Prüfung: Belegverweise, Normen, wörtliche Zitate, Aktenzeichen und Beträge werden gegen die Akte abgeglichen. Die fertige Datei erhalten Sie über den Download-Dialog von IRONSTICK. Auf Wunsch füllt die KI Mandanten-, Fall-, Personen- und Institutionsformulare sichtbar für Sie aus und erfasst Dokumente aus Ihrem Eingang."
+      },
+      "benefit": {
+        "de": "Sie sprechen mit Claude Desktop über Ihre Fälle wie mit einem Mitarbeiter, der jede Akte kennt. Recherche, Entwürfe und Datenerfassung, die sonst Stunden kosten, erledigt die KI in Minuten. Durch die Prüfung jedes Entwurfs gegen die Akte steht kein Zitat und keine Zahl ungeprüft im Schriftsatz."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "bridge_chatgpt",
+      "bit": 51,
+      "group": "bridge",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "ChatGPT Desktop Bridge"
+      },
+      "description": {
+        "de": "Verbindet ChatGPT Desktop direkt mit Ihrem IRONSTICK. Die KI arbeitet mit Ihren echten Falldaten: Sie liest Chroniken, Volltexte und Belege, durchsucht Ihre Akten, prüft Fristen und Termine, zitiert Gesetze aus Ihrer Gesetzesbibliothek und erstellt Schriftsätze, Briefe und E-Mails. Jeder Entwurf durchläuft vor der Auslieferung eine deterministische Prüfung: Belegverweise, Normen, wörtliche Zitate, Aktenzeichen und Beträge werden gegen die Akte abgeglichen. Die fertige Datei erhalten Sie über den Download-Dialog von IRONSTICK. Auf Wunsch füllt die KI Mandanten-, Fall-, Personen- und Institutionsformulare sichtbar für Sie aus und erfasst Dokumente aus Ihrem Eingang."
+      },
+      "benefit": {
+        "de": "Sie sprechen mit ChatGPT Desktop über Ihre Fälle wie mit einem Mitarbeiter, der jede Akte kennt. Recherche, Entwürfe und Datenerfassung, die sonst Stunden kosten, erledigt die KI in Minuten. Durch die Prüfung jedes Entwurfs gegen die Akte steht kein Zitat und keine Zahl ungeprüft im Schriftsatz."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "bridge_qwen",
+      "bit": 52,
+      "group": "bridge",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "Qwen Bridge"
+      },
+      "description": {
+        "de": "Verbindet Qwen direkt mit Ihrem IRONSTICK. Die KI arbeitet mit Ihren echten Falldaten: Sie liest Chroniken, Volltexte und Belege, durchsucht Ihre Akten, prüft Fristen und Termine, zitiert Gesetze aus Ihrer Gesetzesbibliothek und erstellt Schriftsätze, Briefe und E-Mails. Jeder Entwurf durchläuft vor der Auslieferung eine deterministische Prüfung: Belegverweise, Normen, wörtliche Zitate, Aktenzeichen und Beträge werden gegen die Akte abgeglichen. Die fertige Datei erhalten Sie über den Download-Dialog von IRONSTICK. Auf Wunsch füllt die KI Mandanten-, Fall-, Personen- und Institutionsformulare sichtbar für Sie aus und erfasst Dokumente aus Ihrem Eingang."
+      },
+      "benefit": {
+        "de": "Sie sprechen mit Qwen über Ihre Fälle wie mit einem Mitarbeiter, der jede Akte kennt. Recherche, Entwürfe und Datenerfassung, die sonst Stunden kosten, erledigt die KI in Minuten. Durch die Prüfung jedes Entwurfs gegen die Akte steht kein Zitat und keine Zahl ungeprüft im Schriftsatz."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "bridge_kimi",
+      "bit": 53,
+      "group": "bridge",
+      "requires_all": [],
+      "requires_any": [],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "Kimi Bridge"
+      },
+      "description": {
+        "de": "Verbindet Kimi direkt mit Ihrem IRONSTICK. Die KI arbeitet mit Ihren echten Falldaten: Sie liest Chroniken, Volltexte und Belege, durchsucht Ihre Akten, prüft Fristen und Termine, zitiert Gesetze aus Ihrer Gesetzesbibliothek und erstellt Schriftsätze, Briefe und E-Mails. Jeder Entwurf durchläuft vor der Auslieferung eine deterministische Prüfung: Belegverweise, Normen, wörtliche Zitate, Aktenzeichen und Beträge werden gegen die Akte abgeglichen. Die fertige Datei erhalten Sie über den Download-Dialog von IRONSTICK. Auf Wunsch füllt die KI Mandanten-, Fall-, Personen- und Institutionsformulare sichtbar für Sie aus und erfasst Dokumente aus Ihrem Eingang."
+      },
+      "benefit": {
+        "de": "Sie sprechen mit Kimi über Ihre Fälle wie mit einem Mitarbeiter, der jede Akte kennt. Recherche, Entwürfe und Datenerfassung, die sonst Stunden kosten, erledigt die KI in Minuten. Durch die Prüfung jedes Entwurfs gegen die Akte steht kein Zitat und keine Zahl ungeprüft im Schriftsatz."
+      },
+      "bookable_with": {
+        "de": "Grundlizenz"
+      }
+    },
+    {
+      "id": "charts",
+      "bit": 54,
+      "group": "bridge_module",
+      "requires_all": [],
+      "requires_any": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "Charts"
+      },
+      "description": {
+        "de": "Die KI erstellt aus Ihren Falldaten Diagramme: Abläufe und Chronologien, das Beziehungsgeflecht einer Person oder Firma, die Dokumentenübersicht eines Falls und das Netzwerk der verbundenen Fälle. Sie sehen das Diagramm sofort in IRONSTICK und erhalten es als PDF."
+      },
+      "benefit": {
+        "de": "Komplexe Sachverhalte auf einen Blick: für die Besprechung mit dem Mandanten, die Vorbereitung der Verhandlung oder als Anlage. Die KI zeichnet, was in der Akte steht."
+      },
+      "bookable_with": {
+        "de": "mindestens eine Bridge-Lizenz (Claude Desktop, ChatGPT Desktop, Qwen oder Kimi)"
+      }
+    },
+    {
+      "id": "osint_universe",
+      "bit": 55,
+      "group": "bridge_module",
+      "requires_all": [],
+      "requires_any": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "available_from": "1.0.9",
+      "title": {
+        "de": "OSINT und Universum"
+      },
+      "description": {
+        "de": "Visualisiert das Netzwerk aller Personen, Firmen und Institutionen in Ihrem Bestand: als frei befliegbares 3D-Universum, als 2D-Karte und als Geo-Karte mit jedem Standort auf der echten Landkarte. IRONSTICK erkennt Gruppen, die auffällig eng verbunden sind, und die zentralen Figuren des Netzwerks. Mit OSINT-Paketen übernehmen Sie Rechercheergebnisse zu Personen, Firmen und Institutionen in Ihren Bestand."
+      },
+      "benefit": {
+        "de": "Verbindungen, die in Einzelakten verborgen bleiben, werden sichtbar: wer mit wem zusammenhängt, wer im Zentrum steht und wo sich Beteiligte über mehrere Fälle treffen."
+      },
+      "bookable_with": {
+        "de": "mindestens eine Bridge-Lizenz (Claude Desktop, ChatGPT Desktop, Qwen oder Kimi)"
+      }
+    }
+  ]
+}
