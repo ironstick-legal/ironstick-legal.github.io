@@ -1,0 +1,5 @@
+{
+  "date": "2026-12-22",
+  "openai":    { "low": "gpt-5-mini",       "medium": "gpt-4.1",         "big": "gpt-5.2" },
+  "anthropic": { "low": "claude-haiku-5-5", "medium": "claude-sonnet-5", "big": "claude-opus-4-8" }
+}
